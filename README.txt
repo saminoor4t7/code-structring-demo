@@ -1,0 +1,1 @@
+Open index.html in a browser. No installation or server required. Try adding tasks, marking them complete, filtering, and deleting. The JavaScript is intentionally split into small functions to demonstrate code restructuring.
