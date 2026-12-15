@@ -1,35 +1,86 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Code Restructuring Demo</title><link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RefactorLab | Code Restructuring Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="brand">RefactorLab</div><span>Software Reengineering · Live Demo</span></header>
-<main>
-<section class="hero">
-  <p class="eyebrow">CODE RESTRUCTURING IN ACTION</p>
-  <h1>Same behavior.<br><em>Better code.</em></h1>
-  <p class="intro">A tiny task manager showing how restructuring improves readability, maintainability and reuse—without changing what the user experiences.</p>
-  <div class="stats"><div><b id="totalCount">0</b><small>Total tasks</small></div><div><b id="doneCount">0</b><small>Completed</small></div><div><b id="leftCount">0</b><small>Remaining</small></div></div>
-</section>
-<section class="app">
-  <div class="section-head"><div><p class="eyebrow">INTERACTIVE EXAMPLE</p><h2>My tasks</h2></div><span class="live">● LIVE</span></div>
-  <form id="taskForm"><input id="taskInput" placeholder="What needs to be done?" maxlength="70" required><button>Add task</button></form>
-  <div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="active">Active</button><button class="filter" data-filter="completed">Completed</button></div>
-  <ul id="taskList" aria-live="polite"></ul>
-  <p id="emptyState" class="empty">No tasks yet. Add one above to get started.</p>
-</section>
-<section class="explain">
-  <div><p class="eyebrow">WHAT CHANGED?</p><h2>Restructure, don't reinvent.</h2><p>The interface and features stay the same. The internal code is organized into small functions, clear responsibilities and reusable rendering logic.</p></div>
-  <div class="code-card"><div class="code-top"><span>script.js · modular structure</span><span>✓</span></div><pre><code>addTask()
+  <header>
+    <div class="brand" aria-label="RefactorLab">
+      <span class="brand-mark">R</span>
+      <span>RefactorLab</span>
+    </div>
+    <span class="team">Sami · Junaid · Haris · Haroon</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">CODE RESTRUCTURING IN ACTION</p>
+      <h1>Same behavior.<br><em>Better code.</em></h1>
+      <p class="intro">A tiny task manager showing how restructuring improves readability, maintainability and reuse—without changing what the user experiences.</p>
+      <div class="stats">
+        <div><b id="totalCount">0</b><small>Total tasks</small></div>
+        <div><b id="doneCount">0</b><small>Completed</small></div>
+        <div><b id="leftCount">0</b><small>Remaining</small></div>
+      </div>
+    </section>
+
+    <section class="app">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">INTERACTIVE EXAMPLE</p>
+          <h2>My tasks</h2>
+        </div>
+        <span class="live"><span class="live-dot"></span> LIVE</span>
+      </div>
+
+      <form id="taskForm">
+        <input id="taskInput" placeholder="What needs to be done?" maxlength="70" required>
+        <button type="submit">Add task</button>
+      </form>
+
+      <div class="filters" aria-label="Filter tasks">
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="active">Active</button>
+        <button type="button" class="filter" data-filter="completed">Completed</button>
+      </div>
+
+      <ul id="taskList" aria-live="polite"></ul>
+      <p id="emptyState" class="empty">No tasks yet. Add one above to get started.</p>
+    </section>
+
+    <section class="explain">
+      <div>
+        <p class="eyebrow">WHAT CHANGED?</p>
+        <h2>Restructure, don't reinvent.</h2>
+        <p>The interface and features stay the same. The internal code is organized into small functions, clear responsibilities and reusable rendering logic.</p>
+      </div>
+      <div class="code-card">
+        <div class="code-top">
+          <span>script.js · modular structure</span>
+          <span>✓</span>
+        </div>
+        <pre><code>addTask()
 toggleTask()
 deleteTask()
 setFilter()
 renderTasks()
-updateStats()</code></pre></div>
-</section>
-<footer>RefactorLab · Educational demonstration</footer>
-</main>
-<script src="script.js"></script>
-</body></html>
+updateStats()</code></pre>
+      </div>
+    </section>
+
+    <footer>
+      <span>RefactorLab</span>
+      <span>Educational demonstration</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
